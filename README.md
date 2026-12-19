@@ -4,6 +4,8 @@ A Mac menu-bar app that draws guides and layout grids over your whole screen.
 
 **[Download the latest version](https://github.com/ozgurdesign/gridget-bardot/releases/latest)** · [ozgur.ca](https://ozgur.ca/projects/gridget-bardot)
 
+![Gridget Bardot for macOS](screenshots/gridget-bardot.gif)
+
 ## What it does
 
 - **Guides** sit above every window, the menu bar, the Dock and full-screen apps. Clicks pass straight through them.
